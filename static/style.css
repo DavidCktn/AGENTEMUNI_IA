@@ -1,0 +1,18 @@
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.chat-box div {
+    max-width: 80%;
+    word-wrap: break-word;
+}
+
+.bg-primary {
+    background-color: #4f93f7 !important;
+}
+
+.chat-box div {
+    max-width: 80%;
+    margin-left: 5%;
+    margin-right: 5%;
+}

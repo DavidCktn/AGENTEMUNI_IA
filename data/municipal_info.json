@@ -1,0 +1,39 @@
+    {
+    "tramites": {
+        "licencia_construccion": {
+        "titulo": "Requisitos para Licencia de Construcción",
+        "descripcion": "Debe presentar formulario de solicitud, copia del DPI, croquis del terreno y recibo de pago. Atención en Oficina de Urbanismo, 8:00 a 16:00 horas.",
+        "departamento": "Urbanismo"
+        },
+        "licencia_comercial": {
+        "titulo": "Licencia Comercial",
+        "descripcion": "Se requiere formulario de solicitud, patente de comercio y comprobante de pago. Atención en Departamento de Comercio.",
+        "departamento": "Comercio"
+        }
+    },
+    "pagos": {
+        "agua": {
+        "titulo": "Pago de Agua Potable",
+        "descripcion": "Puede pagar en Tesorería Municipal o en Banrural. Horario: 8:00 a 16:00 horas.",
+        "departamento": "Tesorería"
+        },
+        "iusi": {
+        "titulo": "Pago de Impuesto Único Sobre Inmuebles (IUSI)",
+        "descripcion": "El IUSI puede pagarse en Tesorería Municipal presentando el número de cuenta catastral. Horario: 8:00 a 16:00.",
+        "departamento": "Tesorería"
+        }
+    },
+    "reportes": {
+        "bache": {
+        "titulo": "Reporte de Bache en la Vía Pública",
+        "descripcion": "Por favor indique la dirección exacta o punto de referencia. El reporte será enviado al Departamento de Obras Públicas.",
+        "departamento": "Obras Públicas"
+        },
+        "alumbrado": {
+        "titulo": "Reporte de Lámpara Dañada",
+        "descripcion": "Por favor indique la ubicación y, si es posible, número del poste. Será asignado al área de Electricidad.",
+        "departamento": "Electricidad"
+        }
+    }
+    }
+
